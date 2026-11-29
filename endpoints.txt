@@ -1,1 +1,1 @@
-http://94.156.152.70:13143
+https://kumoserver-c3bdborm.manus.space:443
